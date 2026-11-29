@@ -1,0 +1,37 @@
+﻿amendment_social_corporatism = {
+	allowed_laws = {
+		law_interventionism
+		law_laissez_faire
+	}
+	parent = law_interventionism
+
+	can_repeal = {
+		always = yes
+	}
+
+	modifier = {
+		building_throughput_add = 0.05
+		building_minimum_wage_mult = 0.15
+		state_loyalists_from_political_movements_mult = 0.15
+		state_radicals_from_political_movements_mult = -0.15
+		country_capitalists_pol_str_mult = 0.10
+		country_machinists_pol_str_mult = 0.15
+		country_laborers_pol_str_mult = 0.15
+		country_government_dividends_efficiency_add = 0.1
+		country_free_charters_add = 1
+		state_machinists_investment_pool_efficiency_mult = 0.33
+		state_laborers_investment_pool_efficiency_mult = 0.33
+	}
+
+	possible = {
+		NOT = {
+			active_law:lawgroup_economic_system ?= {
+				has_amendment = amendment_type:amendment_corporatized_economy
+			}
+		}
+		OR = {
+			has_law = law_type:law_census_voting
+			has_law = law_type:law_universal_suffrage
+		}
+	}
+}

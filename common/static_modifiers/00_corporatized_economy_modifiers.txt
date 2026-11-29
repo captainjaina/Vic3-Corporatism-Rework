@@ -199,14 +199,17 @@ modifier_ig_fyp_sol_failure = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
 	interest_group_approval_add = -5
 }
+
 modifier_ig_autarky_enacted = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
 	interest_group_approval_add = -5
 }
+
 modifier_ig_fyp_economic_miracle_attraction = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
 	interest_group_pop_attraction_mult = 0.50
 }
+
 # Corporatized Agriculture Scripted Button & Failure Modifiers
 modifier_state_grain_boards = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
@@ -242,15 +245,18 @@ modifier_ig_corporatized_agriculture_failure = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
 	interest_group_approval_add = -5
 }
+
 # First Four Year Plan Active Duration Modifiers
 modifier_first_four_year_plan_active = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
 	country_law_enactment_speed_mult = 0.30
 }
+
 modifier_movement_first_four_year_plan_corporatist = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
 	political_movement_pop_attraction_mult = 0.20
 }
+
 # Enabling Act Event Modifiers
 modifier_enabling_act_emergency_powers = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
@@ -272,8 +278,9 @@ modifier_ig_enabling_act_fascist_betrayal = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
 	interest_group_approval_add = -10
 }
-# National Social Democracy Journal Entry Modifiers
-modifier_national_social_democracy = {
+
+# Social Corporatism Journal Entry Modifiers
+modifier_social_corporatism = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_loyalists_from_political_movements_mult = 0.20
 	state_radicals_from_political_movements_mult = -0.20
@@ -281,17 +288,17 @@ modifier_national_social_democracy = {
 	country_prestige_mult = 0.05
 }
 
-modifier_ig_national_social_democracy_approval = {
+modifier_ig_social_corporatism_approval = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
 	interest_group_approval_add = 5
 }
 
-modifier_national_social_democracy_failure = {
+modifier_social_corporatism_failure = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
 	country_authority_mult = -0.05
 }
 
-modifier_movement_national_social_democracy_failure = {
+modifier_movement_social_corporatism_failure = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
 	political_movement_pop_attraction_mult = 0.20
 }

@@ -207,6 +207,7 @@
  corporatized_economy.13.d: "Ten years of state intervention have failed to tame staple grain prices or modernize rural land tenure. Chronic food inflation has eroded living standards across the country, igniting widespread unrest among the peasantry and alienating rural leaders."
  corporatized_economy.13.f: "\"Half-built canals, unplowed fields, and empty granaries testify to a rural reform that faltered before harvest.\""
  corporatized_economy.13.a: "Brace for rural discontent."
+
  # Enabling Act Event & Modifiers
  modifier_enabling_act_emergency_powers: "Emergency Decree Powers"
  modifier_ig_enabling_act_opposition_outrage: "Outraged by the Enabling Act"
@@ -218,27 +219,31 @@
  corporatized_economy.14.f: "\"In moments of existential peril, the state cannot afford the luxury of divided counsel. One nation, one will, one leadership.\""
  corporatized_economy.14.a: "Pass the Enabling Act and consolidate power."
  corporatized_economy.14.b: "Reject the bill and uphold constitutional rule."
+
  # Totalitarian Consolidation Flavor Event
  corporatized_economy.15.t: "The Architect of the New Order"
  corporatized_economy.15.d: "With the opposition disbanded, the presses silenced, and the security apparatus answering to a single command, no institutional check remains between [SCOPE.sCharacter('supreme_ruler_scope').GetFullName] and the nation [SCOPE.sCharacter('supreme_ruler_scope').GetSheHe] governs."
  corporatized_economy.15.f: "\"[SCOPE.sCharacter('supreme_ruler_scope').GetFullName] is now the unquestioned master of [ROOT.GetCountry.GetName]. The ministries move at [SCOPE.sCharacter('supreme_ruler_scope').GetHerHis] word; the people live by [SCOPE.sCharacter('supreme_ruler_scope').GetHerHis] design. [SCOPE.sCharacter('supreme_ruler_scope').GetSheHe|U] will reshape this nation into the paradise [SCOPE.sCharacter('supreme_ruler_scope').GetSheHe] envisions—remaking society itself, stone by stone and soul by soul, if it must be done. When the great work is finished, [SCOPE.sCharacter('supreme_ruler_scope').GetSheHe] will rest. Yet the work has scarcely begun, and a long road lies ahead...\""
  corporatized_economy.15.a: "Enter the magician"
- # National Social Democracy Journal Entry, Modifiers & Event
- je_national_social_democracy: "The Corporatist Welfare Synthesis"
- je_national_social_democracy_reason: "Under the banner of national solidarity and popular suffrage, our corporatist institutions have begun absorbing the entire social question—pensions, public healthcare, universal schooling, and labor protections—into the framework of the state. Should this grand experiment succeed, even our most ardent nationalist firebrands may discover they were Social Democrats all along."
- je_national_social_democracy_5_years_tt: "[Concept('concept_law', 'Corporate State')] or [Concept('concept_law', 'Social Monarchy')] and [Concept('concept_law', 'Census Suffrage')] or [Concept('concept_law', 'Universal Suffrage')] have been enacted together for at least #v 5 years#! (Current: #v [ROOT.GetCountry.MakeScope.Var('corporatist_social_democracy_prereq_months').GetValue|0]#! / #v 60#! months)"
- je_national_social_democracy_convert_fascists_tt: "All #v Fascist#! [Concept('concept_character', 'Characters')] in [ROOT.GetCountry.GetName] adopt the #v State Socialist#! ideology."
 
- modifier_national_social_democracy: "National Social Democracy"
- modifier_ig_national_social_democracy_approval: "Corporatist Welfare Consensus"
- modifier_national_social_democracy_failure: "Collapsed Welfare Experiment"
- modifier_movement_national_social_democracy_failure: "Disillusioned Mass Movements"
+ # Social Corporatism Journal Entry, Amendment, Modifiers & Event
+ amendment_social_corporatism: "Social Corporatism"
+ amendment_social_corporatism_desc: "Centralized collective bargaining between organized labor and private capital operates under democratic constitutional guarantees, pairing market enterprise with high wage floors, industrial peace, and universal welfare."
+ je_social_corporatism: "Social Corporatism"
+ je_social_corporatism_reason: "Under a democratic corporatist constitution, our institutions have begun mediating class conflict through universal welfare, labor protections, and tripartite negotiation between capital, labor, and the state. Should this consensus hold, private enterprise and organized labor will be bound together in a durable social partnership."
+ je_social_corporatism_convert_fascists_tt: "All #v Fascist#! [Concept('concept_character', 'Characters')] in [ROOT.GetCountry.GetName] adopt either the #v State Socialist#! or #v Corporatist#! ideology."
 
- corporatized_economy.16.t: "A Welfare State in Blackshirts"
- corporatized_economy.16.d: "With universal literacy, public healthcare, comprehensive labor protections, and high living standards secured under a democratic corporatist constitution, the ideological fire of ultranationalist street politics has dissolved into a triumphant, state-managed socialist welfare order."
- corporatized_economy.16.f: "\"Everything within the welfare state, nothing outside the pension fund, nothing against the public school system.\""
- corporatized_economy.16.a: "Perhaps the real revolution was the social safety net we built along the way."
- #Ideology Reworks
+ modifier_social_corporatism: "Social Corporatism"
+ modifier_ig_social_corporatism_approval: "Tripartite Social Consensus"
+ modifier_social_corporatism_failure: "Collapsed Social Partnership"
+ modifier_movement_social_corporatism_failure: "Disillusioned Mass Movements"
+
+ corporatized_economy.16.t: "The Tripartite Accord"
+ corporatized_economy.16.d: "With universal literacy, public healthcare, comprehensive labor protections, and high living standards secured under a democratic corporatist constitution, organized labor and private capital have ratified a historic social compromise, replacing ideological street conflict with institutionalized collective bargaining."
+ corporatized_economy.16.f: "\"Neither class war nor authoritarian decree—prosperity forged at the negotiating table.\""
+ corporatized_economy.16.a: "A durable compromise for a prosperous nation."
+
+ # Ideology Reworks
  ideology_fascist: "Classical Fascism"
  ideology_fascist_desc: "#lore A totalitarian, state-centric ideology that subordinates class conflict, capital, and individual liberty to the supreme authority of the nation-state through corporatist syndicates.#!"
  ideology_national_socialist: "National Socialism"

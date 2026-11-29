@@ -8,13 +8,19 @@
 	is_shown_when_inactive = {
 		NOT = { has_variable = corporatized_agriculture_completed }
 		active_law:lawgroup_economic_system ?= {
-			has_amendment = amendment_type:amendment_corporatized_economy
+			OR = {
+				has_amendment = amendment_type:amendment_corporatized_economy
+				has_amendment = amendment_type:amendment_social_corporatism
+			}
 		}
 	}
 
 	activation_description = {
 		active_law:lawgroup_economic_system ?= {
-			has_amendment = amendment_type:amendment_corporatized_economy
+			OR = {
+				has_amendment = amendment_type:amendment_corporatized_economy
+				has_amendment = amendment_type:amendment_social_corporatism
+			}
 		}
 		market ?= {
 			mg:grain ?= {
@@ -25,7 +31,10 @@
 
 	possible = {
 		active_law:lawgroup_economic_system ?= {
-			has_amendment = amendment_type:amendment_corporatized_economy
+			OR = {
+				has_amendment = amendment_type:amendment_corporatized_economy
+				has_amendment = amendment_type:amendment_social_corporatism
+			}
 		}
 		market ?= {
 			mg:grain ?= {
@@ -107,7 +116,10 @@
 		trigger = {
 			NOT = {
 				active_law:lawgroup_economic_system ?= {
-					has_amendment = amendment_type:amendment_corporatized_economy
+					OR = {
+						has_amendment = amendment_type:amendment_corporatized_economy
+						has_amendment = amendment_type:amendment_social_corporatism
+					}
 				}
 			}
 		}

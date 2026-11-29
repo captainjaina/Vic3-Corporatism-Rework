@@ -10,18 +10,20 @@
 
 	is_shown_when_inactive = {
 		NOT = { has_variable = white_terror_resolved }
+		NOT = { has_journal_entry = je_social_corporatism }
+		NOT = { has_variable = social_corporatism_completed }
 		OR = {
 			has_law = law_type:law_single_party_state
-			has_law = law_type:law_corporate_state
 			has_law = law_type:law_autocracy
 			has_variable = enabling_act_event_fired
 		}
 	}
 
 	activation_description = {
+		NOT = { has_journal_entry = je_social_corporatism }
+		NOT = { has_variable = social_corporatism_completed }
 		OR = {
 			has_law = law_type:law_single_party_state
-			has_law = law_type:law_corporate_state
 			has_law = law_type:law_autocracy
 			has_variable = enabling_act_event_fired
 		}
@@ -40,9 +42,10 @@
 	}
 
 	possible = {
+		NOT = { has_journal_entry = je_social_corporatism }
+		NOT = { has_variable = social_corporatism_completed }
 		OR = {
 			has_law = law_type:law_single_party_state
-			has_law = law_type:law_corporate_state
 			has_law = law_type:law_autocracy
 			has_variable = enabling_act_event_fired
 		}

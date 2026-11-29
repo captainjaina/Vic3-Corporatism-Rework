@@ -1,7 +1,6 @@
 ﻿on_monthly_pulse_country = {
 	events = {
 		corporatized_economy.15
-		corporatized_economy.17
 	}
 	on_actions = {
 		on_corporatized_economy_monthly_pulse
