@@ -66,3 +66,20 @@
  italy_fascism.5.f: "\"We must sweep away every relic of the past—starting with the spiritual tutelage that keeps Italy chained to yesterday.\""
  italy_fascism.5.a: "Let the radical intellectuals speak."
  italy_fascism.5.b: "Reassure the clergy and restrain the agitators."
+
+ modifier_ig_bof_factories_reclaimed: "Strikes Broken by Squadristi"
+ modifier_ig_bof_labor_concessions: "Industrial Mediation Concessions"
+ modifier_ig_bof_san_sepolcro_alarm: "Alarmed by Radical Syndicalism"
+ modifier_bof_rightward_turn: "The Rightward Turn"
+
+ italy_fascism.6.t: "The San Sepolcro Crossroads"
+ italy_fascism.6.d: "As the fascist movement swells into a mass political force, a bitter doctrinal rift has opened within its ranks. Early national-syndicalist firebrands demand fidelity to the radical San Sepolcro program—calling for sweeping labor reforms, heavy taxes on war profits, and the dismantling of aristocratic privilege—while pragmatic organizers argue that only an alliance with conservative elites and the Church can secure power."
+ italy_fascism.6.f: "\"Are we a movement of revolutionary producers, or the armed guard of the old order?\""
+ italy_fascism.6.a: "Hold fast to the radical San Sepolcro program."
+ italy_fascism.6.b: "Make the pragmatic turn toward order and tradition."
+
+ italy_fascism.7.t: "Factory Occupations in [SCOPE.sState('occupied_industrial_state').GetName]"
+ italy_fascism.7.d: "Red banners hang from the gates of major workshops across [SCOPE.sState('occupied_industrial_state').GetName] as striking machinists and factory councils lock out managers and demand workers' control. Industrialists warn that the state is losing control of the economy, while local Fasci squads offer to clear the plants by force."
+ italy_fascism.7.f: "\"If the government will not defend the workshops of the nation, the Blackshirts will.\""
+ italy_fascism.7.a: "Turn a blind eye to the Squadristi."
+ italy_fascism.7.b: "Broker a wage and hours settlement."

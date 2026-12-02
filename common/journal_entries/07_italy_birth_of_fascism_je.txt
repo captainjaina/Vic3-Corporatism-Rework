@@ -113,8 +113,11 @@
 	}
 	on_monthly_pulse = {
 		random_events = {
-			85 = 0
-			15 = italy_fascism.5
+			60 = 0
+			10 = italy_fascism.4
+			10 = italy_fascism.5
+			10 = italy_fascism.6
+			10 = italy_fascism.7
 		}
 	}
 
