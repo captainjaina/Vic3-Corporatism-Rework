@@ -257,8 +257,8 @@ italy_fascism.6 = {
 				add_ideology = ideology_corporatist
 			}
 			if = {
-				limit = { NOT = { has_ideology = ideology:ideology_populist } }
-				add_ideology = ideology_populist
+				limit = { NOT = { has_ideology = ideology:ideology_fascist_ig } }
+				add_ideology = ideology_fascist_ig
 			}
 		}
 		add_loyalists = {
@@ -292,8 +292,8 @@ italy_fascism.6 = {
 		default_option = yes
 		ig:ig_petty_bourgeoisie ?= {
 			if = {
-				limit = { has_ideology = ideology:ideology_populist }
-				remove_ideology = ideology_populist
+				limit = { has_ideology = ideology:ideology_fascist_ig }
+				remove_ideology = ideology_fascist_ig
 			}
 			if = {
 				limit = { has_ideology = ideology:ideology_meritocratic }
