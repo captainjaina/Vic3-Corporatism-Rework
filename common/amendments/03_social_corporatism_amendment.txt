@@ -35,8 +35,3 @@
 		}
 	}
 }
-INJECT:amendment_social_corporatism = {
-	allowed_laws = {
-		law_economy_of_miracles
-	}
-}

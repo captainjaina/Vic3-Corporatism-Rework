@@ -4,7 +4,10 @@
 	group = je_group_internal_affairs
 
 	is_shown_when_inactive = {
-		has_law = law_type:law_interventionism
+		OR = {
+			has_law = law_type:law_interventionism
+			has_law = law_type:law_economy_of_miracles
+		}
 		NOT = {
 			active_law:lawgroup_economic_system ?= {
 				has_amendment = amendment_type:amendment_corporatized_economy
@@ -14,7 +17,10 @@
 
 	activation_description = {
 		has_technology_researched = corporatism
-		has_law = law_type:law_interventionism
+		OR = {
+			has_law = law_type:law_interventionism
+			has_law = law_type:law_economy_of_miracles
+		}
 
 		OR = {
 			has_law = law_type:law_corporatized_unions
@@ -25,7 +31,7 @@
 		OR = {
 			custom_tooltip = {
 				text = je_corporatized_economy_ruler_tt
-				ruler = {
+				ruler ?= {
 					OR = {
 						has_ideology = ideology:ideology_fascist
 						has_ideology = ideology:ideology_corporatist_leader
@@ -34,15 +40,15 @@
 					}
 				}
 			}
-			any_scope_character = {
-				interest_group = {
-					is_in_government = yes
-				}
-				OR = {
-					has_ideology = ideology:ideology_fascist
-					has_ideology = ideology:ideology_corporatist_leader
-					has_ideology = ideology:ideology_national_socialist
+			any_interest_group = {
+				is_in_government = yes
+				leader ?= {
+					OR = {
+						has_ideology = ideology:ideology_fascist
+						has_ideology = ideology:ideology_corporatist_leader
+						has_ideology = ideology:ideology_national_socialist
 						has_ideology = ideology:ideology_clerical_fascist
+					}
 				}
 			}
 		}
@@ -56,7 +62,10 @@
 
 	possible = {
 		has_technology_researched = corporatism
-		has_law = law_type:law_interventionism
+		OR = {
+			has_law = law_type:law_interventionism
+			has_law = law_type:law_economy_of_miracles
+		}
 
 		OR = {
 			has_law = law_type:law_corporatized_unions
@@ -67,7 +76,7 @@
 		OR = {
 			custom_tooltip = {
 				text = je_corporatized_economy_ruler_tt
-				ruler = {
+				ruler ?= {
 					OR = {
 						has_ideology = ideology:ideology_fascist
 						has_ideology = ideology:ideology_corporatist_leader
@@ -76,15 +85,15 @@
 					}
 				}
 			}
-			any_scope_character = {
-				interest_group = {
-					is_in_government = yes
-				}
-				OR = {
-					has_ideology = ideology:ideology_fascist
-					has_ideology = ideology:ideology_corporatist_leader
-					has_ideology = ideology:ideology_national_socialist
-					has_ideology = ideology:ideology_clerical_fascist
+			any_interest_group = {
+				is_in_government = yes
+				leader ?= {
+					OR = {
+						has_ideology = ideology:ideology_fascist
+						has_ideology = ideology:ideology_corporatist_leader
+						has_ideology = ideology:ideology_national_socialist
+						has_ideology = ideology:ideology_clerical_fascist
+					}
 				}
 			}
 		}
@@ -99,41 +108,57 @@
 	immediate = {
 		if = {
 			limit = {
-				ruler = {
+				ruler ?= {
 					OR = {
 						has_ideology = ideology:ideology_fascist
 						has_ideology = ideology:ideology_corporatist_leader
 						has_ideology = ideology:ideology_national_socialist
 						has_ideology = ideology:ideology_clerical_fascist
 					}
+					exists = interest_group
 				}
 			}
-			ruler = {
-				interest_group = {
-					save_scope_as = corporatist_sponsor_ig
+			ruler.interest_group = {
+				save_scope_as = corporatist_sponsor_ig
+			}
+		}
+		else_if = {
+			limit = {
+				any_interest_group = {
+					is_in_government = yes
+					leader ?= {
+						OR = {
+							has_ideology = ideology:ideology_fascist
+							has_ideology = ideology:ideology_corporatist_leader
+							has_ideology = ideology:ideology_national_socialist
+							has_ideology = ideology:ideology_clerical_fascist
+						}
+					}
 				}
+			}
+			random_interest_group = {
+				limit = {
+					is_in_government = yes
+					leader ?= {
+						OR = {
+							has_ideology = ideology:ideology_fascist
+							has_ideology = ideology:ideology_corporatist_leader
+							has_ideology = ideology:ideology_national_socialist
+							has_ideology = ideology:ideology_clerical_fascist
+						}
+					}
+				}
+				save_scope_as = corporatist_sponsor_ig
 			}
 		}
 		else = {
-			random_scope_character = {
-				limit = {
-					interest_group = {
-						is_in_government = yes
-					}
-					OR = {
-						has_ideology = ideology:ideology_fascist
-						has_ideology = ideology:ideology_corporatist_leader
-						has_ideology = ideology:ideology_national_socialist
-						has_ideology = ideology:ideology_clerical_fascist
-					}
-				}
-				interest_group = {
-					save_scope_as = corporatist_sponsor_ig
-				}
+			random_interest_group = {
+				limit = { is_in_government = yes }
+				save_scope_as = corporatist_sponsor_ig
 			}
 		}
 
-		active_law:lawgroup_economic_system = {
+		active_law:lawgroup_economic_system ?= {
 			add_amendment = {
 				type = amendment_type:amendment_corporatized_economy
 				sponsor = scope:corporatist_sponsor_ig

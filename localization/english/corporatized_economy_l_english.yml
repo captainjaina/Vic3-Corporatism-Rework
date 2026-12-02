@@ -46,6 +46,8 @@
  modifier_first_four_year_plan_active: "First Four Year Plan Reform Drive"
  modifier_movement_first_four_year_plan_corporatist: "Corporatist Mobilization"
 
+ law_economy_of_miracles: "Economy of Miracles"
+
  # First Plan Events
  corporatized_economy.1.t: "The First Four Year Plan"
  corporatized_economy.1.d: "Under the direction of our [GetAmendmentType('amendment_corporatized_economy').GetName], the state planning commission has officially ratified the First Four Year Plan. Industrial syndicates, capital reserves, and labor ministries have been placed on a coordinated forty-eight-month schedule to expand national output and enact foundational social reforms."
@@ -252,3 +254,4 @@
  ideology_clerical_fascist_desc: "#lore An authoritarian synthesis of corporatist statecraft and religious traditionalism, seeking to order society through hierarchy, faith, and paternalistic social solidarity.#!"
  from_fascist: "Fascist Leader"
  from_clerical_fascist: "Clerical Fascist Alignment"
+ ideology_fascist_ig: "Fascist"

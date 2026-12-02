@@ -9,24 +9,24 @@
  birth_of_fascism_war_tt: "Nation at War"
  birth_of_fascism_squadristi_tt: "Blackshirt Columns Mobilized"
  birth_of_fascism_stability_tt: "High Living Standards & Civic Peace"
- je_birth_of_fascism_complete_bar_tt: "[GetScriptedProgressBar('birth_of_fascism_progress_bar').GetName] has reached #v 100%#!"
- je_birth_of_fascism_fail_bar_tt: "[GetScriptedProgressBar('birth_of_fascism_progress_bar').GetName] has dropped to #v 0%#!"
+ je_birth_of_fascism_complete_bar_tt: "#v $birth_of_fascism_progress_bar$#! has reached #v 100%#!"
+ je_birth_of_fascism_fail_bar_tt: "#v $birth_of_fascism_progress_bar$#! has dropped to #v 0%#!"
 
  je_birth_of_fascism_ban_squadristi: "Outlaw the Squadristi"
  je_birth_of_fascism_ban_squadristi_desc: "Deploy the Carabinieri and state security forces to disarm Blackshirt squads, raid local Fasci headquarters, and arrest their ringleaders."
- je_birth_of_fascism_ban_squadristi_tt: "[GetScriptedProgressBar('birth_of_fascism_progress_bar').GetName] decreases by #v 25#!"
+ je_birth_of_fascism_ban_squadristi_tt: "#v $birth_of_fascism_progress_bar$#! decreases by #v 25#!"
 
  je_birth_of_fascism_emergency_relief: "Emergency Social Relief"
  je_birth_of_fascism_emergency_relief_desc: "Expand public works, employment relief, and urban food subsidies to defuse the Biennio Rosso crisis and undercut extremist agitation."
- je_birth_of_fascism_emergency_relief_tt: "[GetScriptedProgressBar('birth_of_fascism_progress_bar').GetName] decreases by #v 20#!"
+ je_birth_of_fascism_emergency_relief_tt: "#v $birth_of_fascism_progress_bar$#! decreases by #v 20#!"
 
  je_birth_of_fascism_san_sepolcro_bargain: "Pact of San Sepolcro"
  je_birth_of_fascism_san_sepolcro_bargain_desc: "Align the #v $ig_petty_bourgeoisie$#! behind #v Fascist#! leadership while assuring northern industrialists and Po Valley landowners that nationalist syndicalism will protect property from red revolution."
- je_birth_of_fascism_san_sepolcro_bargain_tt: "[GetScriptedProgressBar('birth_of_fascism_progress_bar').GetName] increases by #v 25#!"
+ je_birth_of_fascism_san_sepolcro_bargain_tt: "#v $birth_of_fascism_progress_bar$#! increases by #v 25#!"
 
  je_birth_of_fascism_deputize_blackshirts: "Unleash the Blackshirt Columns"
  je_birth_of_fascism_deputize_blackshirts_desc: "Give Squadristi punitive expeditions free rein to break socialist strikes, occupy municipal halls, and intimidate parliamentary opponents across Italy."
- je_birth_of_fascism_deputize_blackshirts_tt: "[GetScriptedProgressBar('birth_of_fascism_progress_bar').GetName] increases by #v 25#!"
+ je_birth_of_fascism_deputize_blackshirts_tt: "#v $birth_of_fascism_progress_bar$#! increases by #v 25#!"
 
  modifier_italian_squadristi_mobilized: "Blackshirt Columns Mobilized"
  modifier_italian_elite_pact: "Pact of San Sepolcro"
@@ -54,7 +54,7 @@
  italy_fascism.3.a: "Constitutional order endures."
 
  italy_fascism.4.t: "Putting the Combattimento into Practice"
- italy_fascism.4.d: "One of our paralimitary wing's firebrand has become very vocal about letting them loose on the streets to intimidate our opponents and bring the military to our side."
+ italy_fascism.4.d: "One of our paramilitary wing's firebrands has become very vocal about letting them loose on the streets to intimidate our opponents and bring the military to our side."
  italy_fascism.4.f: "\"Monsters... I've created monsters.\""
  italy_fascism.4.a: "Very well, go and break a few bones"
  italy_fascism.4.b: "We won't risk angering the army, they will be useful in time."

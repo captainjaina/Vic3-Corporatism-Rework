@@ -30,7 +30,7 @@
 		any_interest_group = {
 			is_marginal = no
 			leader ?= {
-				NOR = {
+				OR = {
 					has_ideology = ideology:ideology_fascist
 					has_ideology = ideology:ideology_national_socialist
 					has_ideology = ideology:ideology_clerical_fascist
@@ -52,7 +52,7 @@
 		any_interest_group = {
 			is_marginal = no
 			leader ?= {
-				NOR = {
+				OR = {
 					has_ideology = ideology:ideology_fascist
 					has_ideology = ideology:ideology_national_socialist
 					has_ideology = ideology:ideology_clerical_fascist
