@@ -72,3 +72,34 @@ italy_fascism.3 = {
 		default_option = yes
 	}
 }
+italy_fascism.4 = {
+	type = country_event
+	placement = root
+
+	title = italy_fascism.4.t
+	desc = italy_fascism.4.d
+	flavor = italy_fascism.4.f
+
+	duration = 3
+
+	event_image = {
+		video = "unspecific_politicians_arguing"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+
+	option = {
+		name = italy_fascism.4.a
+		default_option = yes
+		create_character = {
+			is_agitator = yes
+			interest_group = ig_armed_forces
+			ideology = ideology_fascist
+			traits = {
+				firebrand
+				whathful
+			}
+		}
+	}
+}
