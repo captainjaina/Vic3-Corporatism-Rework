@@ -1,0 +1,197 @@
+﻿# Containment Button 1: Crackdown on Squadristi
+je_birth_of_fascism_ban_squadristi = {
+	name = "je_birth_of_fascism_ban_squadristi"
+	desc = "je_birth_of_fascism_ban_squadristi_desc"
+
+	visible = {
+		always = yes
+	}
+
+	possible = {
+		NOT = { has_modifier = modifier_bof_button_cooldown_crackdown }
+		OR = {
+			has_law = law_type:law_dedicated_police
+			has_law = law_type:law_militarized_police
+			has_law = law_type:law_national_guard
+			has_law = law_type:law_secret_police
+		}
+	}
+
+	effect = {
+		set_variable = {
+			name = used_fascist_crackdown
+			value = yes
+		}
+		add_modifier = {
+			name = modifier_bof_button_cooldown_crackdown
+			days = 365
+		}
+		custom_tooltip = {
+			text = je_birth_of_fascism_ban_squadristi_tt
+			scope:journal_entry = {
+				add_progress = {
+					value = -25
+					name = birth_of_fascism_progress_bar
+				}
+			}
+		}
+		add_radicals = {
+			value = 0.05
+			pop_type = shopkeepers
+		}
+		ig:ig_petty_bourgeoisie ?= {
+			add_modifier = {
+				name = modifier_ig_bof_squadristi_banned
+				years = 3
+			}
+		}
+	}
+
+	ai_chance = {
+		base = 25
+	}
+}
+
+# Containment Button 2: Post-War Social & Agrarian Relief
+je_birth_of_fascism_emergency_relief = {
+	name = "je_birth_of_fascism_emergency_relief"
+	desc = "je_birth_of_fascism_emergency_relief_desc"
+
+	visible = {
+		always = yes
+	}
+
+	possible = {
+		NOT = { has_modifier = modifier_bof_button_cooldown_relief }
+		in_default = no
+	}
+
+	effect = {
+		add_modifier = {
+			name = modifier_bof_button_cooldown_relief
+			days = 365
+		}
+		add_modifier = {
+			name = modifier_bof_postwar_relief
+			years = 3
+		}
+		custom_tooltip = {
+			text = je_birth_of_fascism_emergency_relief_tt
+			scope:journal_entry = {
+				add_progress = {
+					value = -20
+					name = birth_of_fascism_progress_bar
+				}
+			}
+		}
+		add_loyalists = {
+			value = 0.05
+			pop_type = laborers
+		}
+	}
+
+	ai_chance = {
+		base = 25
+	}
+}
+
+# Pro-Fascist Button 1: Pact of San Sepolcro & Elite Accord
+je_birth_of_fascism_san_sepolcro_bargain = {
+	name = "je_birth_of_fascism_san_sepolcro_bargain"
+	desc = "je_birth_of_fascism_san_sepolcro_bargain_desc"
+
+	visible = {
+		always = yes
+	}
+
+	possible = {
+		NOT = { has_modifier = modifier_italian_elite_pact }
+		OR = {
+			ig:ig_petty_bourgeoisie ?= { is_marginal = no }
+			ig:ig_industrialists ?= { is_marginal = no }
+		}
+	}
+
+	effect = {
+		add_modifier = {
+			name = modifier_italian_elite_pact
+			years = 5
+		}
+		custom_tooltip = {
+			text = je_birth_of_fascism_san_sepolcro_bargain_tt
+			scope:journal_entry = {
+				add_progress = {
+					value = 25
+					name = birth_of_fascism_progress_bar
+				}
+			}
+		}
+		ig:ig_petty_bourgeoisie ?= {
+			leader ?= {
+				if = {
+					limit = {
+						NOR = {
+							has_ideology = ideology:ideology_fascist
+							has_ideology = ideology:ideology_corporatist_leader
+						}
+					}
+					set_ideology = ideology:ideology_fascist
+				}
+			}
+		}
+		ig:ig_industrialists ?= {
+			add_modifier = {
+				name = modifier_ig_italian_elite_pact
+				years = 5
+			}
+		}
+		ig:ig_landowners ?= {
+			add_modifier = {
+				name = modifier_ig_italian_elite_pact
+				years = 5
+			}
+		}
+	}
+
+	ai_chance = {
+		base = 50
+	}
+}
+
+# Pro-Fascist Button 2: Unleash the Blackshirt Columns
+je_birth_of_fascism_deputize_blackshirts = {
+	name = "je_birth_of_fascism_deputize_blackshirts"
+	desc = "je_birth_of_fascism_deputize_blackshirts_desc"
+
+	visible = {
+		always = yes
+	}
+
+	possible = {
+		NOT = { has_modifier = modifier_italian_squadristi_mobilized }
+	}
+
+	effect = {
+		add_modifier = {
+			name = modifier_italian_squadristi_mobilized
+			years = 5
+		}
+		custom_tooltip = {
+			text = je_birth_of_fascism_deputize_blackshirts_tt
+			scope:journal_entry = {
+				add_progress = {
+					value = 25
+					name = birth_of_fascism_progress_bar
+				}
+			}
+		}
+		add_radicals = {
+			value = 0.05
+			pop_type = laborers
+		}
+	}
+
+	ai_chance = {
+		base = 50
+	}
+}

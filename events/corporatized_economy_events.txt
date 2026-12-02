@@ -311,12 +311,40 @@ corporatized_economy.10 = {
 	option = {
 		name = corporatized_economy.10.a
 		default_option = yes
+
+		# 1. Save active economic amendments and their sponsoring IGs before swapping laws
+		active_law:lawgroup_economic_system = {
+			every_scope_amendment = {
+				if = {
+					limit = { type = amendment_type:amendment_corporatized_economy }
+					root = { set_variable = preserve_amendment_corporatized_economy }
+					sponsor = { save_scope_as = sponsor_corporatized_economy }
+				}
+				# Add additional if-blocks here for any other economic amendments you want preserved
+			}
+		}
+
+		# 2. Enact Economy of Miracles
+		activate_law = law_type:law_economy_of_miracles
+
+		# 3. Re-attach saved amendments onto Economy of Miracles
+		active_law:lawgroup_economic_system = {
+			if = {
+				limit = { root = { has_variable = preserve_amendment_corporatized_economy } }
+				add_amendment = {
+					type = amendment_corporatized_economy
+					sponsor = scope:sponsor_corporatized_economy
+				}
+				root = { remove_variable = preserve_amendment_corporatized_economy }
+			}
+		}
+
 		add_loyalists = {
 			value = 0.10
 		}
 		add_modifier = {
 			name = modifier_fyp_economic_miracle
-			days = 5475
+			days = 3650
 		}
 		every_interest_group = {
 			limit = {

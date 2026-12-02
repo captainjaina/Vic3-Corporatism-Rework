@@ -1,0 +1,91 @@
+﻿birth_of_fascism_progress_bar = {
+	name = "birth_of_fascism_progress_bar"
+	desc = "birth_of_fascism_progress_bar_desc"
+
+	default = yes
+
+	monthly_progress = {
+		if = {
+			limit = {
+				any_political_movement = {
+					is_political_movement_type = movement_fascist
+					political_movement_support >= 0.10
+				}
+			}
+			add = {
+				desc = "birth_of_fascism_movement_support_tt"
+				value = 1.5
+			}
+		}
+		if = {
+			limit = {
+				any_interest_group = {
+					is_in_government = yes
+					leader ?= {
+						OR = {
+							has_ideology = ideology:ideology_fascist
+							has_ideology = ideology:ideology_national_socialist
+							has_ideology = ideology:ideology_clerical_fascist
+							has_ideology = ideology:ideology_corporatist_leader
+						}
+					}
+				}
+			}
+			add = {
+				desc = "birth_of_fascism_gov_leader_tt"
+				value = 2.0
+			}
+		}
+		if = {
+			limit = {
+				any_scope_state = {
+					filter = { is_incorporated = yes }
+					percent >= 0.25
+					turmoil >= 0.15
+				}
+			}
+			add = {
+				desc = "birth_of_fascism_turmoil_tt"
+				value = 1.0
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = yes
+			}
+			add = {
+				desc = "birth_of_fascism_war_tt"
+				value = 1.0
+			}
+		}
+		if = {
+			limit = {
+				has_modifier = modifier_italian_squadristi_mobilized
+			}
+			add = {
+				desc = "birth_of_fascism_squadristi_tt"
+				value = 1.5
+			}
+		}
+		if = {
+			limit = {
+				average_sol >= 14
+				NOT = {
+					any_scope_state = {
+						filter = { is_incorporated = yes }
+						percent >= 0.20
+						turmoil >= 0.15
+					}
+				}
+			}
+			add = {
+				desc = "birth_of_fascism_stability_tt"
+				value = -1.5
+			}
+		}
+	}
+
+	start_value = 35
+	min_value = 0
+	max_value = 100
+}
