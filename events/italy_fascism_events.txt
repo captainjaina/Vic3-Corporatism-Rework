@@ -122,3 +122,83 @@ italy_fascism.4 = {
 		}
 	}
 }
+# Birth of Fascism: Spreading Anticlericalism
+italy_fascism.5 = {
+	type = country_event
+	placement = root
+
+	title = italy_fascism.5.t
+	desc = italy_fascism.5.d
+	flavor = italy_fascism.5.f
+
+	duration = 3
+	cooldown = { years = 10 }
+
+	event_image = {
+		video = "europenorthamerica_political_extremism"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_journal_entry = je_birth_of_fascism
+		ig:ig_intelligentsia ?= {
+			is_marginal = no
+		}
+		NOT = { has_law = law_type:law_state_atheism }
+	}
+
+	# Option A: Let the Futurist and Positivist firebrands agitate
+	option = {
+		name = italy_fascism.5.a
+		create_character = {
+			is_agitator = yes
+			interest_group = ig_intelligentsia
+			ideology = ideology_positivist
+			traits = {
+				firebrand
+				literary
+				charismatic
+			}
+		}
+		add_radicals = {
+			value = 0.05
+			pop_type = clergymen
+		}
+		je:je_birth_of_fascism ?= {
+			add_progress = {
+				value = 5
+				name = birth_of_fascism_progress_bar
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+
+	# Option B: Reassure the Church and curb anticlerical agitation
+	option = {
+		name = italy_fascism.5.b
+		default_option = yes
+		add_loyalists = {
+			value = 0.15
+			pop_type = clergymen
+		}
+		ig:ig_devout ?= {
+			add_modifier = {
+				name = modifier_ig_bof_clergy_reassured
+				years = 3
+			}
+		}
+		je:je_birth_of_fascism ?= {
+			add_progress = {
+				value = -5
+				name = birth_of_fascism_progress_bar
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+}

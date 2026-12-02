@@ -58,3 +58,11 @@
  italy_fascism.4.f: "\"Monsters... I've created monsters.\""
  italy_fascism.4.a: "Very well, go and break a few bones"
  italy_fascism.4.b: "We won't risk angering the army, they will be useful in time."
+
+ modifier_ig_bof_clergy_reassured: "Clerical Privileges Reassured"
+
+ italy_fascism.5.t: "Spreading Anticlericalism"
+ italy_fascism.5.d: "Radical intellectuals, futurist pamphleteers, and militant nationalists have launched a fierce press campaign across Italy's cities, denouncing clerical influence in public life as an obstacle to national renewal. While young academics rally to their call, parish priests warn that the movement threatens the moral foundations of the country."
+ italy_fascism.5.f: "\"We must sweep away every relic of the past—starting with the spiritual tutelage that keeps Italy chained to yesterday.\""
+ italy_fascism.5.a: "Let the radical intellectuals speak."
+ italy_fascism.5.b: "Reassure the clergy and restrain the agitators."

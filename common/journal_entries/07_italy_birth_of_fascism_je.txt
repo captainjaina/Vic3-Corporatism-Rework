@@ -111,6 +111,12 @@
 			popup = yes
 		}
 	}
+	on_monthly_pulse = {
+		random_events = {
+			85 = 0
+			15 = italy_fascism.5
+		}
+	}
 
 	scripted_progress_bar = birth_of_fascism_progress_bar
 
