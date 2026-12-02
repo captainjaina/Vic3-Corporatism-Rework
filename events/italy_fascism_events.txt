@@ -72,6 +72,7 @@ italy_fascism.3 = {
 		default_option = yes
 	}
 }
+# Military Fascist Agitator Spawn
 italy_fascism.4 = {
 	type = country_event
 	placement = root
@@ -85,7 +86,7 @@ italy_fascism.4 = {
 	duration = 3
 
 	event_image = {
-		video = "unspecific_politicians_arguing"
+		video = "southamerica_public_figure_assassination"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
@@ -100,7 +101,8 @@ italy_fascism.4 = {
 			ideology = ideology_fascist
 			traits = {
 				firebrand
-				ambitious
+				bigoted
+				reckless
 			}
 		}
 	}
@@ -113,6 +115,10 @@ italy_fascism.4 = {
 		add_loyalists = {
 			value = 0.15
 			pop_type = officers
+		}
+		add_loyalists = {
+			value = 0.05
+			pop_type = laborers
 		}
 	}
 }
