@@ -313,3 +313,120 @@ rise_of_fascism.4 = {
 		}
 	}
 }
+# Agitators Emerge
+rise_of_fascism.5 = {
+	type = country_event
+	placement = root
+
+	title = rise_of_fascism.5.t
+	desc = rise_of_fascism.5.d
+	flavor = rise_of_fascism.5.f
+
+	duration = 3
+
+	event_image = {
+		video = "europenorthamerica_political_extremism"
+	}
+
+	trigger = {
+		has_technology_researched = mass_propaganda
+		OR = {
+			ig:ig_petty_bourgeoisie ?= { is_marginal = no }
+			ig:ig_devout ?= { is_marginal = no }
+			ig:ig_trade_unions ?= { is_marginal = no }
+			ig:ig_armed_forces ?= { is_marginal = no }
+		}
+	}
+	# Petite Bourgeoise Agitator
+	option = {
+		name = rise_of_fascism.5.a
+		show_as_unavailable = { always = yes }
+		trigger = {
+			ig:ig_petty_bourgeoisie ?= {
+				is_marginal = no
+			}
+		}
+		create_character = {
+			is_agitator = yes
+			interest_group = ig_petty_bourgeoisie
+			ideology = ideology_fascist
+			traits = {
+				firebrand
+				charismatic
+				demagogue
+			}
+		}
+		ai_chance = {
+			base = 75
+		}
+	}
+	# Devout Agitator
+	option = {
+		name = rise_of_fascism.5.b
+		show_as_unavailable = { always = yes }
+		trigger = {
+			ig:ig_devout ?= {
+				is_marginal = no
+			}
+		}
+		create_character = {
+			is_agitator = yes
+			interest_group = ig_devout
+			ideology = ideology_clerical_fascist
+			traits = {
+				firebrand
+				charismatic
+				demagogue
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	# Trade Union Agitator
+	option = {
+		name = rise_of_fascism.5.c
+		show_as_unavailable = { always = yes }
+		trigger = {
+			ig:ig_trade_unions ?= {
+				is_marginal = no
+			}
+		}
+		create_character = {
+			is_agitator = yes
+			interest_group = ig_trade_unions
+			ideology = ideology_national_socialist
+			traits = {
+				firebrand
+				charismatic
+				demagogue
+			}
+		}
+		ai_chance = {
+			base = 5
+		}
+	}
+	# Armed Forces Agitator
+	option = {
+		name = rise_of_fascism.5.d1
+		show_as_unavailable = { always = yes }
+		trigger = {
+			ig:ig_armed_forces ?= {
+				is_marginal = no
+			}
+		}
+		create_character = {
+			is_agitator = yes
+			interest_group = ig_armed_forces
+			ideology = ideology_fascist
+			traits = {
+				firebrand
+				charismatic
+				demagogue
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}

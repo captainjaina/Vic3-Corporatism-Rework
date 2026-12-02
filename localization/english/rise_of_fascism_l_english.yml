@@ -68,3 +68,11 @@
  rise_of_fascism.4.f: ""A government that cannot control the streets cannot govern at all.""
  rise_of_fascism.4.a: "Refuse and expel them from the coalition!"
  rise_of_fascism.4.b: "Hand over the ministries to preserve the coalition."
+ 
+ rise_of_fascism.5.t: "The Agitators Emerge"
+ rise_of_fascism.5.d: "Fascist agitators have begun to organize mass rallies and street demonstrations, drawing thousands of supporters and intimidating opponents."
+ rise_of_fascism.5.f: ""The people are restless, and the agitators are restless. The two will meet in the streets.""
+ rise_of_fascism.5.a: "Endorse the popular agitator"
+ rise_of_fascism.5.b: "Endorse the religious agitator"
+ rise_of_fascism.5.c: "Endorse the union agitator"
+ rise_of_fascism.5.d1: "Endorse the military agitator"
