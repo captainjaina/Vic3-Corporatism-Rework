@@ -48,7 +48,7 @@ je_birth_of_fascism_ban_squadristi = {
 	}
 
 	ai_chance = {
-		base = 25
+		value = 25
 	}
 }
 
@@ -91,7 +91,7 @@ je_birth_of_fascism_emergency_relief = {
 	}
 
 	ai_chance = {
-		base = 25
+		value = 25
 	}
 }
 
@@ -154,7 +154,7 @@ je_birth_of_fascism_san_sepolcro_bargain = {
 	}
 
 	ai_chance = {
-		base = 50
+		value = 50
 	}
 }
 
@@ -192,6 +192,6 @@ je_birth_of_fascism_deputize_blackshirts = {
 	}
 
 	ai_chance = {
-		base = 50
+		value = 50
 	}
 }

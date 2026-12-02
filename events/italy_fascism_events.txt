@@ -79,7 +79,9 @@ italy_fascism.4 = {
 	title = italy_fascism.4.t
 	desc = italy_fascism.4.d
 	flavor = italy_fascism.4.f
-
+	trigger = {
+		has_modifier = modifier_italian_squadristi_mobilized
+	}
 	duration = 3
 
 	event_image = {
@@ -98,8 +100,19 @@ italy_fascism.4 = {
 			ideology = ideology_fascist
 			traits = {
 				firebrand
-				whathful
+				ambitious
 			}
+		}
+	}
+	option = {
+		name = italy_fascism.4.b
+		add_radicals = {
+			value = 0.15
+			pop_type = soldiers
+		}
+		add_loyalists = {
+			value = 0.15
+			pop_type = officers
 		}
 	}
 }
