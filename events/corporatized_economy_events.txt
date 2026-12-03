@@ -762,6 +762,63 @@ corporatized_economy.16 = {
 	}
 }
 
+# Corporatized Economy Amendment Choice
+corporatized_economy.17 = {
+	type = country_event
+	placement = root
+
+	title = corporatized_economy.17.t
+	desc = corporatized_economy.17.d
+	flavor = corporatized_economy.17.f
+
+	duration = 3
+
+	event_image = {
+		video = "europenorthamerica_capitalists_meeting"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/law_icons/corporatized_unions.dds"
+
+	immediate = {
+		if = {
+			limit = { NOT = { exists = scope:corporatist_sponsor_ig } }
+			random_interest_group = {
+				limit = { is_in_government = yes }
+				save_scope_as = corporatist_sponsor_ig
+			}
+		}
+	}
+
+	# Option A: Subordinate private capital to national syndicates
+	option = {
+		name = corporatized_economy.17.a
+		default_option = yes
+		active_law:lawgroup_economic_system ?= {
+			add_amendment = {
+				type = amendment_type:amendment_corporatized_economy
+				sponsor = scope:corporatist_sponsor_ig
+			}
+		}
+		ai_chance = {
+			base = 85
+		}
+	}
+
+	# Option B: Preserve private capitalist autonomy
+	option = {
+		name = corporatized_economy.17.b
+		set_variable = corporatized_economy_declined
+		add_loyalists = {
+			value = 0.05
+			pop_type = capitalists
+		}
+		ai_chance = {
+			base = 15
+		}
+	}
+}
+
 # Debug Event: Spawn Fascist Variant Agitators
 corporatized_economy.99 = {
 	type = country_event

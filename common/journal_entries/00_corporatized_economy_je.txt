@@ -4,6 +4,7 @@
 	group = je_group_internal_affairs
 
 	is_shown_when_inactive = {
+		NOT = { has_variable = corporatized_economy_declined }
 		OR = {
 			has_law = law_type:law_interventionism
 			has_law = law_type:law_economy_of_miracles
@@ -61,6 +62,7 @@
 	}
 
 	possible = {
+		NOT = { has_variable = corporatized_economy_declined }
 		has_technology_researched = corporatism
 		OR = {
 			has_law = law_type:law_interventionism
@@ -158,11 +160,9 @@
 			}
 		}
 
-		active_law:lawgroup_economic_system ?= {
-			add_amendment = {
-				type = amendment_type:amendment_corporatized_economy
-				sponsor = scope:corporatist_sponsor_ig
-			}
+		trigger_event = {
+			id = corporatized_economy.17
+			popup = yes
 		}
 	}
 

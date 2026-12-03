@@ -255,3 +255,10 @@
  from_fascist: "Fascist Leader"
  from_clerical_fascist: "Clerical Fascist Alignment"
  ideology_fascist_ig: "Fascist"
+
+ # Corporatized Economy Choice Event
+ corporatized_economy.17.t: "The Corporatization of Capital"
+ corporatized_economy.17.d: "With corporatist institutions and leadership firmly entrenched in the state, ministers from the [SCOPE.sIG('corporatist_sponsor_ig').GetName] have drafted an economic decree subordinating private enterprise to state-directed syndicates and administrative planners. Adopting the measure will curb capitalist autonomy in favor of national coordination, though we may still choose to leave private enterprise untouched."
+ corporatized_economy.17.f: "\"Property is not abolished, nor is it left sovereign; it becomes a function exercised in the service of the nation.\""
+ corporatized_economy.17.a: "Subordinate private capital to the syndicates."
+ corporatized_economy.17.b: "Leave private enterprise autonomous."
