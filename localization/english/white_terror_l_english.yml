@@ -57,3 +57,7 @@
  white_terror.3.f: ""Render unto Caesar what is Caesar's—so long as Caesar respects the sanctuary.""
  white_terror.3.a: "Negotiate a pragmatic Concordat with the Devout."
  white_terror.3.b: "Seize confessional schools and youth leagues for the state."
+
+ je_white_terror_not_social_corp_tt: "Has #v not#! completed #v Social Corporatism#!"
+ je_white_terror_fascism_resolved_tt: "The #v Rise of Fascism#! crisis has been resolved"
+ je_white_terror_enabling_act_tt: "The #v Enabling Act#! has been passed"

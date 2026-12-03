@@ -30,7 +30,7 @@ je_birth_of_fascism_ban_squadristi = {
 			text = je_birth_of_fascism_ban_squadristi_tt
 			scope:journal_entry = {
 				add_progress = {
-					value = -25
+					value = -15
 					name = birth_of_fascism_progress_bar
 				}
 			}
@@ -79,7 +79,7 @@ je_birth_of_fascism_emergency_relief = {
 			text = je_birth_of_fascism_emergency_relief_tt
 			scope:journal_entry = {
 				add_progress = {
-					value = -20
+					value = -10
 					name = birth_of_fascism_progress_bar
 				}
 			}
@@ -121,7 +121,7 @@ je_birth_of_fascism_san_sepolcro_bargain = {
 			text = je_birth_of_fascism_san_sepolcro_bargain_tt
 			scope:journal_entry = {
 				add_progress = {
-					value = 25
+					value = 15
 					name = birth_of_fascism_progress_bar
 				}
 			}
@@ -180,7 +180,7 @@ je_birth_of_fascism_deputize_blackshirts = {
 			text = je_birth_of_fascism_deputize_blackshirts_tt
 			scope:journal_entry = {
 				add_progress = {
-					value = 25
+					value = 15
 					name = birth_of_fascism_progress_bar
 				}
 			}

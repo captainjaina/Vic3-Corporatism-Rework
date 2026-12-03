@@ -9,7 +9,11 @@
 	scripted_button = je_rise_of_fascism_deputize_squads
 
 	is_shown_when_inactive = {
-		NOT = { c:ITA ?= this }
+		NOR = {
+			c:ITA ?= this
+			country_has_primary_culture = cu:north_italian
+			country_has_primary_culture = cu:south_italian
+		}
 		has_technology_researched = mass_propaganda
 		NOT = { has_variable = rise_of_fascism_resolved }
 		NOT = { has_law = law_type:law_corporate_state }

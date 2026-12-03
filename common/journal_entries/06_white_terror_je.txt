@@ -9,33 +9,59 @@
 	scripted_button = je_white_terror_settle_accounts
 
 	is_shown_when_inactive = {
+		has_technology_researched = mass_propaganda
 		NOT = { has_variable = white_terror_resolved }
 		NOT = { has_journal_entry = je_social_corporatism }
 		NOT = { has_variable = social_corporatism_completed }
 		OR = {
-			has_law = law_type:law_single_party_state
-			has_law = law_type:law_autocracy
+			has_variable = rise_of_fascism_resolved
 			has_variable = enabling_act_event_fired
+			has_law = law_type:law_single_party_state
+			has_law = law_type:law_corporate_state
+			AND = { 
+				has_law = law_type:law_autocracy 
+				has_variable = rise_of_fascism_resolved 
+			}
 		}
 	}
 
 	activation_description = {
 		NOT = { has_journal_entry = je_social_corporatism }
-		NOT = { has_variable = social_corporatism_completed }
-		OR = {
-			has_law = law_type:law_single_party_state
-			has_law = law_type:law_autocracy
-			has_variable = enabling_act_event_fired
+		custom_tooltip = {
+			text = je_white_terror_not_social_corp_tt
+			NOT = { has_variable = social_corporatism_completed }
 		}
-		any_interest_group = {
-			is_marginal = no
-			leader ?= {
+		calc_true_if = {
+			amount >= 2
+			custom_tooltip = {
+				text = je_white_terror_fascism_resolved_tt
+				has_variable = rise_of_fascism_resolved
+			}
+			custom_tooltip = {
+				text = je_white_terror_enabling_act_tt
+				has_variable = enabling_act_event_fired
+			}
+			has_law = law_type:law_single_party_state
+			has_law = law_type:law_corporate_state
+		}
+		OR = {
+			ruler ?= {
 				OR = {
 					has_ideology = ideology:ideology_fascist
 					has_ideology = ideology:ideology_national_socialist
 					has_ideology = ideology:ideology_clerical_fascist
 					has_ideology = ideology:ideology_corporatist_leader
-					has_ideology = ideology:ideology_authoritarian
+				}
+			}
+			any_interest_group = {
+				is_in_government = yes
+				leader ?= {
+					OR = {
+						has_ideology = ideology:ideology_fascist
+						has_ideology = ideology:ideology_national_socialist
+						has_ideology = ideology:ideology_clerical_fascist
+						has_ideology = ideology:ideology_corporatist_leader
+					}
 				}
 			}
 		}
@@ -43,21 +69,41 @@
 
 	possible = {
 		NOT = { has_journal_entry = je_social_corporatism }
-		NOT = { has_variable = social_corporatism_completed }
-		OR = {
-			has_law = law_type:law_single_party_state
-			has_law = law_type:law_autocracy
-			has_variable = enabling_act_event_fired
+		custom_tooltip = {
+			text = je_white_terror_not_social_corp_tt
+			NOT = { has_variable = social_corporatism_completed }
 		}
-		any_interest_group = {
-			is_marginal = no
-			leader ?= {
+		calc_true_if = {
+			amount >= 2
+			custom_tooltip = {
+				text = je_white_terror_fascism_resolved_tt
+				has_variable = rise_of_fascism_resolved
+			}
+			custom_tooltip = {
+				text = je_white_terror_enabling_act_tt
+				has_variable = enabling_act_event_fired
+			}
+			has_law = law_type:law_single_party_state
+			has_law = law_type:law_corporate_state
+		}
+		OR = {
+			ruler ?= {
 				OR = {
 					has_ideology = ideology:ideology_fascist
 					has_ideology = ideology:ideology_national_socialist
 					has_ideology = ideology:ideology_clerical_fascist
 					has_ideology = ideology:ideology_corporatist_leader
-					has_ideology = ideology:ideology_authoritarian
+				}
+			}
+			any_interest_group = {
+				is_in_government = yes
+				leader ?= {
+					OR = {
+						has_ideology = ideology:ideology_fascist
+						has_ideology = ideology:ideology_national_socialist
+						has_ideology = ideology:ideology_clerical_fascist
+						has_ideology = ideology:ideology_corporatist_leader
+					}
 				}
 			}
 		}
@@ -65,7 +111,7 @@
 
 	scripted_progress_bar = white_terror_progress_bar
 
-# Outcome 1: Total State Consolidated (100 Progress)
+	# Outcome 1: Total State Consolidated (100 Progress)
 	outcome = {
 		header = je_standard_completion_header
 		effect_header = je_standard_on_completion_header

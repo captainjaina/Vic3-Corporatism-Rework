@@ -238,8 +238,16 @@ italy_fascism.6 = {
 		has_journal_entry = je_birth_of_fascism
 		ig:ig_petty_bourgeoisie ?= {
 			is_marginal = no
+			leader ?= {
+				OR = {
+					has_ideology = ideology:ideology_fascist
+					has_ideology = ideology:ideology_national_socialist
+					has_ideology = ideology:ideology_clerical_fascist
+					has_ideology = ideology:ideology_corporatist_leader
+				}
+			}
 		}
-		scope:journal_entry ?= {
+		je:je_birth_of_fascism ?= {
 			"scripted_bar_progress(birth_of_fascism_progress_bar)" >= 45
 		}
 	}
@@ -259,6 +267,18 @@ italy_fascism.6 = {
 			if = {
 				limit = { NOT = { has_ideology = ideology:ideology_fascist_ig } }
 				add_ideology = ideology_fascist_ig
+			}
+			if = {
+				limit = { NOT = { has_ideology = ideology:ideology_defensist } }
+				add_ideology = ideology_defensist
+			}
+			if = {
+				limit = { has_ideology = ideology:ideology_meritocratic }
+				remove_ideology = ideology_meritocratic
+			}
+			if = {
+				limit = { NOT = { has_ideology = ideology:ideology_managerial } }
+				add_ideology = ideology_managerial
 			}
 		}
 		add_loyalists = {
@@ -306,6 +326,14 @@ italy_fascism.6 = {
 			if = {
 				limit = { NOT = { has_ideology = ideology:ideology_corporatist } }
 				add_ideology = ideology_corporatist
+			}
+			if = {
+				limit = { NOT = { has_ideology = ideology:ideology_paternalistic } }
+				add_ideology = ideology_paternalistic
+			}
+			if = {
+				limit = { NOT = { has_ideology = ideology:ideology_managerial } }
+				add_ideology = ideology_managerial
 			}
 		}
 		add_modifier = {

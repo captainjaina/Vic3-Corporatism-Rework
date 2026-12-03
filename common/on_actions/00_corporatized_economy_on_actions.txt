@@ -11,6 +11,10 @@
 	}
 	random_events = {
 		5 = 0
+		1 = rise_of_fascism.5
+	}
+	random_events = {
+		5 = 0
 		1 = rise_of_fascism.2
 		1 = rise_of_fascism.3
 		1 = rise_of_fascism.4
