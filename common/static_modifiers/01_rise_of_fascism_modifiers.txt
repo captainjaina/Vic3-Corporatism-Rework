@@ -12,7 +12,7 @@ modifier_mandate_of_the_march = {
 
 modifier_mandate_of_the_march_ig = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	interest_group_pol_str_mult = 0.20
+	interest_group_pol_str_mult = 0.75
 }
 
 # Button Modifiers

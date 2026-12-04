@@ -115,6 +115,7 @@
 			popup = yes
 		}
 	}
+
 	on_monthly_pulse = {
 		random_events = {
 			60 = 0
@@ -127,7 +128,7 @@
 
 	scripted_progress_bar = birth_of_fascism_progress_bar
 
-	# Outcome 1: March on Rome Triumphs (Momentum hits 100 or Corporate/Single-Party State is passed)
+	# Outcome 1: March on Rome Triumphs (Momentum hits 100 or Corporate/Social Monarchy/Single-Party State is passed)
 	outcome = {
 		header = je_standard_completion_header
 		effect_header = je_standard_on_completion_header
@@ -172,15 +173,12 @@
 			if = {
 				limit = {
 					NOT = { has_law = law_type:law_corporate_state }
+					NOT = { has_law = law_type:law_social_monarchy }
 					NOT = { has_law = law_type:law_single_party_state }
 				}
 				trigger_event = { id = rise_of_fascism.1 popup = yes }
 			}
 			else = {
-				add_modifier = {
-					name = modifier_mandate_of_the_march
-					years = 5
-				}
 				trigger_event = { id = italy_fascism.2 popup = yes }
 			}
 		}

@@ -46,6 +46,10 @@ italy_fascism.2 = {
 	option = {
 		name = italy_fascism.2.a
 		default_option = yes
+		add_modifier = {
+			name = modifier_mandate_of_the_march
+			years = 5
+		}
 	}
 }
 
