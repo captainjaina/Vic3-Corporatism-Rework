@@ -325,7 +325,7 @@ rise_of_fascism.5 = {
 	flavor = rise_of_fascism.5.f
 
 	duration = 3
-	cooldown = { years = 10 }
+	cooldown = { years = 30 }
 
 	event_image = {
 		video = "europenorthamerica_political_extremism"
@@ -333,12 +333,18 @@ rise_of_fascism.5 = {
 
 	trigger = {
 		has_technology_researched = mass_propaganda
+		NOT = {
+			has_variable = fasc_agitators_emerged
+		}
 		OR = {
 			ig:ig_petty_bourgeoisie ?= { is_marginal = no }
 			ig:ig_devout ?= { is_marginal = no }
 			ig:ig_trade_unions ?= { is_marginal = no }
 			ig:ig_armed_forces ?= { is_marginal = no }
 		}
+	}
+	immediate = {
+		set_variable = fasc_agitators_emerged
 	}
 	# Petite Bourgeoise Agitator
 	option = {
