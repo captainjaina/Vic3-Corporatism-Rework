@@ -229,7 +229,7 @@ italy_fascism.6 = {
 	flavor = italy_fascism.6.f
 
 	duration = 3
-	cooldown = { years = 20 }
+	cooldown = { years = 30 }
 
 	event_image = {
 		video = "unspecific_politicians_arguing"
@@ -372,7 +372,7 @@ italy_fascism.7 = {
 	flavor = italy_fascism.7.f
 
 	duration = 3
-	cooldown = { years = 10 }
+	cooldown = { years = 30 }
 
 	event_image = {
 		video = "unspecific_factory_closed"

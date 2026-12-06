@@ -118,6 +118,7 @@ rise_of_fascism.2 = {
 	flavor = rise_of_fascism.2.f
 
 	duration = 3
+	cooldown = { years = 4 }
 
 	event_image = {
 		video = "unspecific_vandalized_storefront"
@@ -183,7 +184,7 @@ rise_of_fascism.3 = {
 	flavor = rise_of_fascism.3.f
 
 	duration = 3
-
+	cooldown = { years = 4 }
 	event_image = {
 		video = "unspecific_politicians_arguing"
 	}
@@ -246,6 +247,7 @@ rise_of_fascism.4 = {
 	flavor = rise_of_fascism.4.f
 
 	duration = 3
+	cooldown = { years = 4 }
 
 	event_image = {
 		video = "unspecific_ruler_speaking_to_people"
@@ -323,6 +325,7 @@ rise_of_fascism.5 = {
 	flavor = rise_of_fascism.5.f
 
 	duration = 3
+	cooldown = { years = 10 }
 
 	event_image = {
 		video = "europenorthamerica_political_extremism"
